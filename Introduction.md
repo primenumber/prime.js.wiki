@@ -1,5 +1,7 @@
 ## 画像とサウンドのロード
 
+詳しくは [loadImages](loadImages), [loadSounds](loadSounds)
+
 ```
 loadImages([
     "image1.png",
