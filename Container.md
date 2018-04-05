@@ -8,7 +8,7 @@ new Container
 
 なし
 
-## プロパティ
+## メンバー
 
 - visible
 可視（bool値）
