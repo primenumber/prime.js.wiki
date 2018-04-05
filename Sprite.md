@@ -1,3 +1,5 @@
+for detail: [PIXI.Sprite](http://pixijs.download/release/docs/PIXI.Sprite.html)
+
 ## 作成
 
 ImageObject関数
