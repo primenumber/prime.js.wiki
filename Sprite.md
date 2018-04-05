@@ -10,6 +10,7 @@ image_url: 画像のURL
 
 指定した画像のテクスチャを持つSpriteを作成する。
 予めloadImages関数で画像を読み込んでおく必要がある。
+表示するにはstageやstageに追加されたContainerにaddChildする必要がある　詳しくは[stage](stage)
 
 ## プロパティ
 
