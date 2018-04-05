@@ -24,7 +24,7 @@ function init() {
 
 ## メインループ
 
-毎フレームmainloop()が呼ばれる
+毎フレームmainloop()が呼ばれる　詳しくは[mainloop](mainloop)
 ゲームのメインルーチンを書くと良い
 
 ```
