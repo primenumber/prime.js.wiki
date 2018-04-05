@@ -29,5 +29,6 @@ function init() {
 
 ```
 function mainloop(delta) {
+  // ここにコードを書く
 }
 ```
