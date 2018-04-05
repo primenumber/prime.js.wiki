@@ -26,3 +26,15 @@ Y座標（ピクセル）
 高さの倍率（相対値 1.0: 等倍)
 - rotation
 回転（ラジアン）
+
+# メソッド
+
+addChild
+
+### 引数
+
+child: 子要素に追加するDisplayObject(SpriteやText, Containerなど)
+
+### 動作
+
+子要素にchildを追加する
