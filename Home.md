@@ -13,3 +13,4 @@ Welcome to the prime.js wiki!
 - [Sprite](Sprite)
 - [Text](Text)
 - [Container](Container)
+- [isKeyDown](isKeyDown)
