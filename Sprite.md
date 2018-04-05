@@ -14,7 +14,7 @@ image_url: 画像のURL
 予めloadImages関数で画像を読み込んでおく必要がある。
 表示するにはstageやstageに追加されたContainerにaddChildする必要がある　詳しくは[stage](stage)
 
-## プロパティ
+## メンバー
 
 - x
 X座標（ピクセル）
