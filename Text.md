@@ -14,7 +14,7 @@ style: テキストのスタイル（この引数は省略可能）
 
 指定したスタイルのテキストを作成する。表示するにはstageやstageに追加されたContainerにaddChildする必要がある　詳しくは[stage](stage)
 
-## プロパティ
+## メンバー
 
 - visible
 可視（bool値）
