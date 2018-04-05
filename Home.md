@@ -8,6 +8,7 @@ Welcome to the prime.js wiki!
 - [loadSounds](loadSounds)
 - [init](init)
 - [mainloop](mainloop)
+- [stage](stage)
 - [Sprite](Sprite)
 - [Text](Text)
 - [Container](Container)
