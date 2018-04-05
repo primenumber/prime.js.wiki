@@ -14,3 +14,4 @@ Welcome to the prime.js wiki!
 - [Text](Text)
 - [Container](Container)
 - [isKeyDown](isKeyDown)
+- [hitTestRectangle](hitTestRectangle)
