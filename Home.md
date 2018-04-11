@@ -15,4 +15,5 @@ Welcome to the prime.js wiki!
 - [Text](Text)
 - [Container](Container)
 - [isKeyDown](isKeyDown)
+- [mouseX, mouseY, isMouseDown](mouse)
 - [hitTestRectangle](hitTestRectangle)
