@@ -1,6 +1,7 @@
 Welcome to the prime.js wiki!
 
 [Introduction](Introduction)
+[Trouble Shooting](TroubleShooting)
 
 ## Documents
 
